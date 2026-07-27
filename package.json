@@ -1,7 +1,7 @@
 {
-  "name": "test-editor",
+  "name": "omid-portfolio",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,7 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@omidtz/react-editor": "^0.2.0",
+    "framer-motion": "^12.42.2",
+    "lucide-react": "^1.27.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7"
   },
@@ -25,8 +26,7 @@
     "globals": "^17.7.0",
     "vite": "^8.1.1"
   },
-  "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
-  "main": "eslint.config.js",
-  "author": "",
+  "description": "OMID — Full-Stack AI Engineer portfolio",
+  "author": "OMID",
   "license": "ISC"
 }
